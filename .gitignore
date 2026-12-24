@@ -21,3 +21,5 @@ potgresql connection.txt
 .env.cutover
 .env*.local
 
+
+.turbo/

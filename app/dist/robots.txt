@@ -1,0 +1,3 @@
+# Fictional, per-visitor content: nothing should be indexed.
+User-Agent: *
+Disallow: /
